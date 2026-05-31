@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+.history/
+
+# PyCharm
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Temporary Files
+tmp/
+temp/
+
+# SQLite
+*.sqlite
+*.sqlite3
+
+# Notebook Exports
+*.nbconvert.ipynb
+
+# Docker
+docker-compose.override.yml
+
+models/X_train.pkl
+models/X_test.pkl
+models/y_train.pkl
+models/y_test.pkl
+
+data/
+
+*.keras
